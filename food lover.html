@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Food Lover — warm dining, seasonal plates, and reservations in the heart of the city.">
+    <title>Food Lover — Restaurant</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.3.0/css/all.min.css">
+    <!--
+      Recommended local files (drop into ./img/ to replace Unsplash placeholders):
+      logo.png              — navbar mark
+      hero-bg.jpg           — header / hero background (wide, ~1920px)
+      about-chef.jpg        — “Our story” beside text
+      menu-burger.jpg       — classic menu: burger
+      menu-pizza.jpg        — classic menu: pizza
+      menu-pasta.jpg        — classic menu: pasta
+      special-1.jpg … 6.jpg — Special Menu cards (square or 4:3)
+      chef-choice.jpg       — Chef’s Choice feature shot
+      gallery-1.jpg … 6.jpg — Gallery thumbnails
+      breckfastIcon.png, lunchIcon.png, dessertIcon.png — hours icons (your existing names)
+    -->
+</head>
+<body>
+    <header id="home" class="site-header">
+        <div class="header-bg" role="img" aria-label="Warmly lit restaurant table with shared plates"></div>
+        <div class="header-overlay"></div>
+
+        <div class="top-bar">
+            <a href="#home" class="brand">
+                <img src="./img/logo.png" alt="" class="brand-logo" width="48" height="48" onerror="this.remove()">
+                <span class="brand-name">Food Lover</span>
+            </a>
+
+            <button type="button" class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+                <span class="nav-toggle-bar"></span>
+                <span class="nav-toggle-bar"></span>
+                <span class="nav-toggle-bar"></span>
+            </button>
+
+            <nav id="site-nav" class="site-nav" aria-label="Primary">
+                <ul class="nav-list">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#specials">Specials</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+
+        <div class="hero-inner reveal">
+            <p class="eyebrow">Est. with love for good company</p>
+            <h1 class="hero-title">Welcome to <span class="accent-text">Food Lover</span></h1>
+            <p class="hero-lead">Seasonal ingredients, slow-roasted flavors, and plates meant for lingering conversations.</p>
+            <div class="hero-actions">
+                <a href="#contact" class="btn btn-primary">Book a table</a>
+                <a href="#specials" class="btn btn-ghost">Today’s specials</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="about" class="section about reveal">
+            <div class="container about-grid">
+                <div class="about-copy">
+                    <h2 class="section-title">Our kitchen, your table</h2>
+                    <p class="section-lead">We’re a small team obsessed with sourcing: herbs from the windowsill, bread from the bakery down the lane, and mains that taste like Sunday afternoon.</p>
+                    <ul class="about-highlights">
+                        <li><i class="fa-solid fa-leaf" aria-hidden="true"></i> Farm-led weekly menu</li>
+                        <li><i class="fa-solid fa-fire-burner" aria-hidden="true"></i> Wood-fired &amp; slow-cooked</li>
+                        <li><i class="fa-solid fa-wine-glass" aria-hidden="true"></i> Pairings from small makers</li>
+                    </ul>
+                </div>
+                <figure class="about-media">
+                    <img
+                        src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=900&q=80"
+                        alt="Chef finishing a plate in soft kitchen light"
+                        width="900"
+                        height="1100"
+                        loading="lazy"
+                        data-local="img/about-chef.jpg">
+                </figure>
+            </div>
+        </section>
+
+        <section id="menu" class="section menu-classic reveal">
+            <div class="container">
+                <header class="section-head">
+                    <p class="eyebrow">Crowd favorites</p>
+                    <h2 class="section-title">Classic menu</h2>
+                    <p class="section-lead">The orders we never take off the board—comfort done with care.</p>
+                </header>
+                <div class="menu-items">
+                    <article class="menu-card">
+                        <div class="menu-card-media">
+                            <img
+                                src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=800&q=80"
+                                alt="Gourmet burger with melted cheese"
+                                width="800"
+                                height="640"
+                                loading="lazy"
+                                data-local="img/menu-burger.jpg">
+                        </div>
+                        <div class="menu-card-body">
+                            <h3>Smash &amp; thyme burger</h3>
+                            <p>Aged cheddar, caramelized onion, brioche that actually holds up.</p>
+                            <span class="price">$18</span>
+                        </div>
+                    </article>
+                    <article class="menu-card">
+                        <div class="menu-card-media">
+                            <img
+                                src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=800&q=80"
+                                alt="Wood-fired pizza with fresh basil"
+                                width="800"
+                                height="640"
+                                loading="lazy"
+                                data-local="img/menu-pizza.jpg">
+                        </div>
+                        <div class="menu-card-body">
+                            <h3>Margherita ardor</h3>
+                            <p>Mozzarella di bufala, blistered crust, olive oil kiss.</p>
+                            <span class="price">$22</span>
+                        </div>
+                    </article>
+                    <article class="menu-card">
+                        <div class="menu-card-media">
+                            <img
+                                src="https://images.unsplash.com/photo-1621996346565-e3dbc353d226?auto=format&fit=crop&w=800&q=80"
+                                alt="Creamy pasta with herbs"
+                                width="800"
+                                height="640"
+                                loading="lazy"
+                                data-local="img/menu-pasta.jpg">
+                        </div>
+                        <div class="menu-card-body">
+                            <h3>Pappardelle al ragù</h3>
+                            <p>Long braise, pecorino, a little lemon zest at the end.</p>
+                            <span class="price">$24</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="specials" class="section specials reveal">
+            <div class="container">
+                <header class="section-head section-head--light">
+                    <p class="eyebrow">This week only</p>
+                    <h2 class="section-title">Special menu</h2>
+                    <p class="section-lead">Six plates rotating with the market—snap a photo, we won’t judge.</p>
+                </header>
+                <div class="special-grid">
+                    <article class="special-card special-card--tall">
+                        <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=80" alt="Grilled ribs with glaze" loading="lazy" data-local="img/special-1.jpg">
+                        <div class="special-card-overlay">
+                            <h3>Sticky pomegranate ribs</h3>
+                            <span class="price price--light">$28</span>
+                        </div>
+                    </article>
+                    <article class="special-card">
+                        <img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&w=800&q=80" alt="Seared salmon on vegetables" loading="lazy" data-local="img/special-2.jpg">
+                        <div class="special-card-overlay">
+                            <h3>Salmon, brown butter capers</h3>
+                            <span class="price price--light">$32</span>
+                        </div>
+                    </article>
+                    <article class="special-card">
+                        <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=800&q=80" alt="Fresh salad with burrata" loading="lazy" data-local="img/special-3.jpg">
+                        <div class="special-card-overlay">
+                            <h3>Burrata &amp; stone fruit</h3>
+                            <span class="price price--light">$16</span>
+                        </div>
+                    </article>
+                    <article class="special-card special-card--wide">
+                        <img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=1200&q=80" alt="Artisan pasta dish" loading="lazy" data-local="img/special-4.jpg">
+                        <div class="special-card-overlay">
+                            <h3>Hand-cut tagliatelle, wild mushrooms</h3>
+                            <span class="price price--light">$26</span>
+                        </div>
+                    </article>
+                    <article class="special-card">
+                        <img src="https://images.unsplash.com/photo-1506084868230-bb9d95f24719?auto=format&fit=crop&w=800&q=80" alt="Dessert tart with berries" loading="lazy" data-local="img/special-5.jpg">
+                        <div class="special-card-overlay">
+                            <h3>Brown butter fig tart</h3>
+                            <span class="price price--light">$12</span>
+                        </div>
+                    </article>
+                    <article class="special-card">
+                        <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=800&q=80" alt="Shared tasting plates" loading="lazy" data-local="img/special-6.jpg">
+                        <div class="special-card-overlay">
+                            <h3>Chef’s snack board</h3>
+                            <span class="price price--light">$34</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="chefs-choice" class="section chefs-choice reveal">
+            <div class="container chefs-layout">
+                <div class="chefs-visual">
+                    <div class="chefs-badge">Chef’s choice</div>
+                    <img
+                        class="chefs-photo"
+                        src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1000&q=80"
+                        alt="Shared dinner spread with wine glasses"
+                        width="1000"
+                        height="1200"
+                        loading="lazy"
+                        data-local="img/chef-choice.jpg">
+                    <div class="chefs-note">
+                        <p>“Cook like you’re feeding friends—then invite the whole room.”</p>
+                        <span>— Marco, head chef</span>
+                    </div>
+                </div>
+                <div class="chefs-copy">
+                    <h2 class="section-title">The Sunday supper table</h2>
+                    <p class="section-lead">A family-style feast: slow-roasted mains, seasonal sides, and a dessert that disappears before the coffee arrives. Serves two to four; we’ll pack the rest if you tap out.</p>
+                    <dl class="chefs-meta">
+                        <div>
+                            <dt>Includes</dt>
+                            <dd>Starter, main, sides, dessert</dd>
+                        </div>
+                        <div>
+                            <dt>Wine</dt>
+                            <dd>Optional pairing +$36</dd>
+                        </div>
+                        <div>
+                            <dt>Per person</dt>
+                            <dd><strong class="accent-text">$48</strong></dd>
+                        </div>
+                    </dl>
+                    <a href="#contact" class="btn btn-primary">Reserve this experience</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery" class="section gallery reveal">
+            <div class="container">
+                <header class="section-head">
+                    <p class="eyebrow">From the pass</p>
+                    <h2 class="section-title">Gallery</h2>
+                    <p class="section-lead">Imperfect edges, real steam, the clink of glasses—our kind of symmetry.</p>
+                </header>
+                <div class="gallery-mosaic">
+                    <figure class="gallery-cell gallery-cell--lg">
+                        <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1200&q=80" alt="Overhead view of colorful dishes" loading="lazy" data-local="img/gallery-1.jpg">
+                    </figure>
+                    <figure class="gallery-cell">
+                        <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=700&q=80" alt="Bruschetta and drinks" loading="lazy" data-local="img/gallery-2.jpg">
+                    </figure>
+                    <figure class="gallery-cell gallery-cell--tall">
+                        <img src="https://images.unsplash.com/photo-1551218808-94e220e084d2?auto=format&fit=crop&w=700&q=80" alt="Hands garnishing a dish" loading="lazy" data-local="img/gallery-3.jpg">
+                    </figure>
+                    <figure class="gallery-cell">
+                        <img src="https://images.unsplash.com/photo-1432139555190-d585bf2af140?auto=format&fit=crop&w=700&q=80" alt="Pasta plate close-up" loading="lazy" data-local="img/gallery-4.jpg">
+                    </figure>
+                    <figure class="gallery-cell gallery-cell--wide">
+                        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80" alt="Restaurant interior with warm lights" loading="lazy" data-local="img/gallery-5.jpg">
+                    </figure>
+                    <figure class="gallery-cell">
+                        <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=700&q=80" alt="Plated dessert" loading="lazy" data-local="img/gallery-6.jpg">
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <section id="hours" class="section hours reveal">
+            <div class="container">
+                <header class="section-head">
+                    <p class="eyebrow">When we’re firing the stoves</p>
+                    <h2 class="section-title">Hours</h2>
+                </header>
+                <div class="daytime-items">
+                    <div class="daytime-item">
+                        <img src="./img/breckfastIcon.png" alt="" width="64" height="64" loading="lazy">
+                        <h3>Breakfast</h3>
+                        <p>8:00 — 11:00</p>
+                    </div>
+                    <div class="daytime-item">
+                        <img src="./img/lunchIcon.png" alt="" width="64" height="64" loading="lazy">
+                        <h3>Lunch</h3>
+                        <p>12:00 — 15:00</p>
+                    </div>
+                    <div class="daytime-item">
+                        <img src="./img/dessertIcon.png" alt="" width="64" height="64" loading="lazy">
+                        <h3>Dinner</h3>
+                        <p>17:00 — late</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section contact reveal">
+            <div class="container contact-grid">
+                <div class="contact-intro">
+                    <p class="eyebrow">Say hello</p>
+                    <h2 class="section-title">Reservations &amp; notes</h2>
+                    <p class="section-lead">Tell us the occasion—we’ll save a corner table or the long bench by the window.</p>
+                    <address class="contact-address">
+                        <p><i class="fa-solid fa-location-dot" aria-hidden="true"></i> 128 Orchard Lane, Food District</p>
+                        <p><i class="fa-solid fa-phone" aria-hidden="true"></i> <a href="tel:+15550109">(555) 0109</a></p>
+                        <p><i class="fa-solid fa-envelope" aria-hidden="true"></i> <a href="mailto:hello@foodlover.co">hello@foodlover.co</a></p>
+                    </address>
+                </div>
+                <form class="contact-form" action="#" method="post">
+                    <label class="sr-only" for="name">Your name</label>
+                    <input id="name" name="name" type="text" placeholder="Your name" autocomplete="name" required>
+                    <label class="sr-only" for="email">Your email</label>
+                    <input id="email" name="email" type="email" placeholder="Your email" autocomplete="email" required>
+                    <label class="sr-only" for="message">Your message</label>
+                    <textarea id="message" name="message" placeholder="Date, time, party size, dietary notes…" required></textarea>
+                    <button type="submit" class="btn btn-primary btn-full">Send message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <a href="#home" class="footer-brand">Food Lover</a>
+            <nav class="footer-nav" aria-label="Footer">
+                <a href="#menu">Menu</a>
+                <a href="#specials">Specials</a>
+                <a href="#chefs-choice">Chef’s table</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <div class="footer-social">
+                <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+                <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+                <a href="#" aria-label="Email us"><i class="fa-solid fa-envelope" aria-hidden="true"></i></a>
+            </div>
+        </div>
+        <p class="footer-copy">© <span id="year">2026</span> Food Lover. Crafted slowly, served warmly.</p>
+    </footer>
+
+    <script>
+        (function () {
+            var nav = document.getElementById('site-nav');
+            var toggle = document.querySelector('.nav-toggle');
+            var year = document.getElementById('year');
+            if (year) year.textContent = new Date().getFullYear();
+
+            if (toggle && nav) {
+                toggle.addEventListener('click', function () {
+                    var open = nav.classList.toggle('is-open');
+                    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+                    toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+                });
+                nav.querySelectorAll('a').forEach(function (link) {
+                    link.addEventListener('click', function () {
+                        nav.classList.remove('is-open');
+                        toggle.setAttribute('aria-expanded', 'false');
+                        toggle.setAttribute('aria-label', 'Open menu');
+                    });
+                });
+            }
+
+            if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+                var reveals = document.querySelectorAll('.reveal');
+                var observer = new IntersectionObserver(function (entries) {
+                    entries.forEach(function (entry) {
+                        if (entry.isIntersecting) {
+                            entry.target.classList.add('is-visible');
+                            observer.unobserve(entry.target);
+                        }
+                    });
+                }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+                reveals.forEach(function (el) { observer.observe(el); });
+            } else {
+                document.querySelectorAll('.reveal').forEach(function (el) { el.classList.add('is-visible'); });
+            }
+        })();
+    </script>
+</body>
+</html>
